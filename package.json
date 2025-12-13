@@ -1,0 +1,31 @@
+{
+  "name": "static-pulumi-component",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/metrotranscom/static-pulumi-component.git"
+  },
+  "keywords": [
+    "pulumi",
+    "static"
+  ],
+  "author": "Glenn Brown",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/metrotranscom/static-pulumi-component/issues"
+  },
+  "homepage": "https://github.com/metrotranscom/static-pulumi-component#readme",
+  "description": "",
+  "devDependencies": {
+    "@types/node": "^25.0.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@pulumi/aws": "^7.14.0",
+    "@pulumi/pulumi": "^3.212.0"
+  }
+}
